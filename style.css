@@ -1,0 +1,361 @@
+* {
+  margin: 0;
+  font-weight: 400;
+}
+.home {
+  background-image: url(../images/bakery-image.jpg);
+  background-color: rgba(0, 0, 0, 0.4);
+  height: 120vh;
+  background-size: 100% 100%;
+  overflow: auto;
+}
+.content {
+  text-align: center;
+  color: white;
+  margin-top: 200px;
+}
+.content-first-p {
+  font-size: 22px;
+  margin: 0 0 5 0;
+}
+.content-second-p {
+  font-size: 24px;
+  margin: 10 0 20 0;
+}
+h1 {
+  font-size: 76px;
+  margin: 0 0 18 0;
+}
+.nav {
+  background-color: transparent;
+}
+.nav-logo {
+  background-color: transparent;
+  width: 15%;
+  margin-top: 10px;
+  float: left;
+}
+.nav-logo img {
+  width: 100%;
+}
+.nav-bar {
+  background-color: transparent;
+}
+.nav-bar ul {
+  margin-top: 10px;
+  float: right;
+}
+.nav-bar ul li {
+  list-style-type: none;
+  float: left;
+  padding: 15px;
+  font-size: 18px;
+}
+.nav-bar ul li a {
+  text-decoration: none;
+  color: white;
+}
+.clear-fix {
+  clear: both;
+}
+.nav-bar-container {
+  width: 90%;
+  margin: auto;
+}
+.btn {
+  font-size: 16px;
+  font-weight: 700;
+  padding: 15px 28px;
+  color: white;
+  border: 2px solid transparent;
+  border-radius: 4px;
+}
+.btn1 {
+  background-color: #8E7754;
+  margin: 0 0 12 0;
+}
+.btn2 {
+  background-color: transparent;
+  border: 2px solid white;
+  margin: 0 0 12 12;
+}
+.scroll {
+  width: 32px;
+  height: 50px;
+  border: 2px solid rgba(255, 255, 255, 0.7);
+  border-radius: 24px;
+  margin: auto;
+  margin-top: 90px;
+}
+.who-we-are {
+  background-color: white;
+  height: 120vh;
+  position: relative;
+}
+.who-pic {
+  width: 515px;
+  height: 500px;
+  display: inline-block;
+  position: absolute;
+  background-image: url(../images/who-we-are.jpg);
+  background-size: 100% 100%;
+  margin-left: 80px;
+  margin-top: 100px;
+  margin-bottom: 100px;
+}
+.who-content {
+  background-color: white;
+  width: 515px;
+  height: 500px;
+  display: inline-block;
+  position: absolute;
+  margin: 100 0 100 0;
+  right: 80px;
+}
+.who-content h2 {
+  font-size: 32px;
+  margin: 18 0 25 0;
+}
+.who-content p {
+  font-size: 17px;
+  color: #686868;
+  margin: 0 0 25 0;
+  line-height: 2;
+}
+.icon {
+  width: 40px;
+  height: 40px;
+  border: 1px solid #686868;
+  border-radius: 50%;
+  overflow: hidden;
+}
+.icon img {
+  width: 80%;
+  margin: 4;
+}
+.icon-table {
+  padding: 10 0 10 0;
+  margin-left: 0;
+}
+.our-location {
+  background-color: rgb(248, 248, 248);
+  height: 110vh;
+  position: relative;
+}
+.our-location-content {
+  width: 515px;
+  height: 500px;
+  display: inline-block;
+  position: absolute;
+  margin: 140 0 100 0;
+  left: 80px;
+}
+.our-location-content h2 {
+  font-size: 32px;
+  margin: 18 0 25 0;
+}
+.our-location-content p {
+  font-size: 17px;
+  color: #686868;
+  margin: 0 0 25 0;
+  line-height: 2;
+}
+.our-location-img {
+  width: 515px;
+  height: 400px;
+  display: inline-block;
+  position: absolute;
+  background-size: 100% 100%;  
+  background-image: url(../images/our-location.jpg);
+  right: 80px;
+  margin: 100 0 100 0;
+}
+.items-box {
+  box-sizing: border-box;
+  width: 100%;
+  left: 0;
+  right: 0;
+}
+.items {
+  width: 28%;
+  text-align: center;
+  float: left;
+  padding: 20;
+}
+.items img {
+  width: 100%;
+}
+.items h4 {
+  padding: 30px;
+  padding-bottom: 20px;
+  font-size: 22px;
+  color: #303030;
+}
+.items p {
+  font-size: 17px;
+  color: #686868;
+  line-height: 2;
+}
+.our-baking {
+  text-align: center;
+  margin: 80 0 0 0;
+}
+.our-baking h3 {
+  font-size: 30px;
+  color: #303030;
+  padding: 0 0 24 0;
+}
+.our-baking p {
+  font-size: 17px;
+  color: #888888;
+  padding: 0 0 44 0;
+}
+.bread {
+  margin: 0 0 0 40px;
+}
+.contact {
+  background: #F8F8F8;
+  padding: 60px;
+  height: 100vh;
+}
+.contact-information {
+  width: 45%;
+  float: left;
+  padding-right:25px ;
+}
+.contact-information h2 {
+  color: #303030;
+  font-size: 32px;
+}
+.contact-information p {
+  color: #686868;
+  font-size: 17px;
+  line-height: 2;
+}
+.contact-location {
+  float: right;
+
+}
+.pre-contact {
+  margin-top: 40px;
+}
+.last-contact {
+  height: 55vh;
+  background-color: #403D38;
+  padding-top: 60px;
+  padding-bottom: 52px;
+}
+.last-contact-about-us {
+  padding: 0 16px;
+  width: 23%;
+  height: 100%;
+  float: left;
+}
+.last-contact-container h4 {
+  color: #ffffff;
+  font-size: 18px;
+}
+.last-contact-container p {
+  color: #969696;
+  font-size: 16px;
+  line-height: 2;
+}
+.last-contact-container li {
+  color: #969696;
+  font-size: 16px;
+  line-height: 2;
+}
+.l-c-first-p {
+  margin-bottom: 20px;
+}
+.last-contact-container {
+  padding: 10px 60px;
+}
+.last-contact-special-hours {
+  float: left;
+  width: 23%;
+}
+.last-contact-special-hours h4 {
+  margin-bottom: 25px;
+}
+.contact-ul ul {
+  padding-left: 20px;
+}
+
+.contact-li {
+  border-bottom: 0.667px solid #969696;
+  padding-bottom: 7px;
+  margin-bottom: 6px;
+}
+.contact-details {
+  width: 23%;
+  float: left;
+}
+.contact-details h4 {
+  margin-bottom: 25px;
+}
+.icon2 {
+  width: 20px;
+  height: 20px;
+}
+.icon2 img {
+  width: 100%;
+}
+.last-a a {
+  text-decoration: none;
+  color: #969696;
+}
+.last-contact-about-us {
+  margin-left: 0;
+  margin-right: 9px;
+}
+.last-contact-special-hours {
+  margin-left: 9px;
+  margin-right: 9px;
+}
+.contact-details {
+  margin-left: 9px;
+  margin-right: 0;
+}
+.contact-td {
+  border-bottom: 0.667px solid #969696;
+  padding-bottom: 12px;
+  margin-bottom: 6px;
+  padding-top: 12px;
+  margin-top: 6;
+}
+.exception {
+  border-top: 0;
+  padding-top: 0;
+  margin-top: 0;
+}
+.ending {
+  background-color: #353330;
+  text-align: center;
+}
+.ending-img {
+  padding: 60 0 25 0;
+}
+.ending-content {
+  padding-bottom: 50px;
+}
+.ending-content p {
+  color: #777777;
+  font-size: 15px;
+}
+.ending-icon {
+  display: inline-block;
+  width: 35px;
+  height: 35px;
+  border: 1px solid #686868;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 0 7 0 7;
+}
+.ending-icon img {
+  vertical-align: middle;
+  width: 100%;
+}
+.ending-icons-container {
+  padding-top: 25px;
+}
